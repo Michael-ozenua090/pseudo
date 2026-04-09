@@ -1,0 +1,311 @@
+/* --- 1. SETTINGS & RESET --- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* [VIDEO CONCEPT] Pillar 1: Base font size 10px for easy math (1rem = 10px) */
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.6rem;
+    line-height: 1.6;
+    color: #0f172a;
+    background-color: #ffffff;
+}
+
+/* [VIDEO CONCEPT] Fluid container with relative width */
+.container {
+    max-width: 120rem;
+    width: 90%;
+    margin: 0 auto;
+}
+
+section {
+    padding: 10rem 0;
+}
+
+.bg-light { background-color: #f8fafc; }
+
+.section-title {
+    font-size: 3.6rem;
+    text-align: center;
+    margin-bottom: 6rem;
+    font-weight: 800;
+}
+
+/* --- 2. NAVIGATION --- */
+.navbar {
+    padding: 2.5rem 0;
+    background: #ffffff;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#nav-toggle { display: none; }
+
+.menu-btn {
+    display: none;
+    font-size: 2.4rem;
+    font-weight: 600;
+    color: #64748b;
+    cursor: pointer;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.menu-btn:hover { color: #2563eb; }
+
+@media (max-width: 37.5rem) {
+    .menu-btn {
+        position: absolute;
+        top: 2rem;
+        right: 2rem;
+        z-index: 1100;
+        display: block;
+    }
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 3.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #64748b;
+    font-size: 1.5rem;
+    font-weight: 600;
+    /* transition: Defines how CSS properties change over time. Here, all properties transition smoothly over 0.4s with a cubic-bezier easing function for a natural feel. */
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.nav-links a:hover { color: #2563eb; }
+
+/* --- 3. HERO SECTION (Pillar 2: Grid) --- */
+.hero-grid {
+    display: grid;
+    /* grid-template-columns: Defines the columns of the grid. Here, 1.2fr means the first column takes 1.2 fractional units, 1fr means the second takes 1 fractional unit, creating a ratio where the text area is slightly wider than the visual area. */
+    grid-template-columns: 1.2fr 1fr;
+    gap: 8rem;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 6.4rem;
+    line-height: 1.1;
+    margin-bottom: 2.5rem;
+}
+
+.hero p {
+    font-size: 2.2rem;
+    color: #64748b;
+    margin-bottom: 4rem;
+}
+
+.visual-box {
+    height: 40rem;
+    background: #f8fafc;
+    border-radius: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10rem;
+    color: #2563eb;
+}
+
+/* --- 4. BUTTONS & CARDS --- */
+.btn {
+    display: inline-block;
+    padding: 1.5rem 3.5rem;
+    border-radius: 1rem;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.6rem;
+    /* transition: Defines how CSS properties change over time. Here, all properties transition smoothly over 0.4s with a cubic-bezier easing function for a natural feel. */
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.btn-primary { background: #2563eb; color: white; margin-right: 2rem; }
+.btn-secondary { border: 2px solid #e2e8f0; color: #0f172a; }
+
+.btn:hover { 
+    /* pseudo-class :hover triggers when the user points the mouse at the button.
+       This is a common pseudo-class used for interactive hover effects on links/buttons. */
+    /* transform: Applies a 2D transformation to the element. Here, translateY(-3px) moves the button up by 3px on hover for a lift effect. */
+    transform: translateY(-3px); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+}
+
+/* Grid components */
+.grid { display: grid; gap: 4rem; }
+
+.skills-grid { 
+    /* grid-template-columns: Defines the columns of the grid. Here, repeat(3, 1fr) creates three equal-width columns, each taking 1 fractional unit of the available space. */
+    grid-template-columns: repeat(3, 1fr); 
+}
+
+.skill-card {
+    padding: 5rem;
+    background: white;
+    border-radius: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.skill-card i { font-size: 4.5rem; color: #2563eb; margin-bottom: 2.5rem; }
+
+/* --- 5. GALLERY & HOVER EFFECTS --- */
+.project-grid { 
+    /* grid-template-columns: Defines the columns of the grid. Here, repeat(3, 1fr) creates three equal-width columns, each taking 1 fractional unit of the available space. */
+    grid-template-columns: repeat(3, 1fr); 
+}
+
+.project-card {
+    background: white;
+    border-radius: 2rem;
+    overflow: hidden;
+    /* transition: Defines how CSS properties change over time. Here, all properties transition smoothly over 0.4s with a cubic-bezier easing function for a natural feel. */
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.project-image {
+    height: 28rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.project-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(37, 99, 235, 0.9);
+    display: flex;
+    /* flex-direction: Defines the direction of the flex container's main axis. Here, 'column' arranges flex items vertically from top to bottom, stacking the text and button. */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem;
+    opacity: 0;
+    /* transition: Defines how CSS properties change over time. Here, all properties transition smoothly over 0.4s with a cubic-bezier easing function for a natural feel. */
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    color: white;
+}
+
+.project-card:hover .project-overlay { opacity: 1; }
+.project-card:hover { 
+    /* pseudo-class :hover is used here to detect pointer hover over project cards.
+       Another example is :focus for keyboard focus; :active for pressed state; :visited for visited links. */
+    /* transform: Applies a 2D transformation to the element. Here, translateY(-1rem) moves the card up by 1rem on hover for a subtle lift effect. */
+    transform: translateY(-1rem); 
+}
+
+.project-info { padding: 2.5rem; }
+
+/* --- 6. TIMELINE --- */
+.timeline { border-left: 3px solid #2563eb; padding-left: 3rem; margin-top: 4rem; }
+.timeline-item { position: relative; margin-bottom: 5rem; }
+.dot {
+    position: absolute; left: -4.1rem; top: 0;
+    height: 2rem; width: 2rem; background: #2563eb;
+    border-radius: 50%; border: 4px solid #ffffff;
+}
+
+/* --- 7. CONTACT SECTION --- */
+.contact-info { text-align: center; max-width: 60rem; margin: 0 auto; }
+.contact-details { display: flex; justify-content: center; gap: 4rem; margin: 4rem 0; }
+.contact-item { display: flex; align-items: center; gap: 1rem; }
+.contact-item i { font-size: 2.5rem; color: #2563eb; }
+
+
+.footer{
+    text-align: center;
+}
+
+/* --- 7. [VIDEO CONCEPT] MEDIA QUERIES --- */
+
+/* DESCENDING ORDER: Large to Small [00:05:40] */
+
+@media (max-width: 75rem) { /* 1200px */
+    html { font-size: 56.25%; } /* One-line scaling [00:29:50] */
+}
+
+@media (max-width: 56.25rem) { /* 900px */
+    html { font-size: 50%; }
+    .hero-grid { 
+        /* grid-template-columns: Defines the columns of the grid. Here, 1fr creates a single column layout for smaller screens. */
+        grid-template-columns: 1fr; 
+        text-align: center; 
+    }
+    .skills-grid { 
+        /* grid-template-columns: Defines the columns of the grid. Here, 1fr 1fr creates two equal-width columns for medium screens. */
+        grid-template-columns: 1fr 1fr; 
+    }
+    .project-grid { 
+        /* grid-template-columns: Defines the columns of the grid. Here, 1fr 1fr creates two equal-width columns for medium screens. */
+        grid-template-columns: 1fr 1fr; 
+    }
+    .contact-details { flex-direction: column; align-items: center; }
+}
+
+@media (max-width: 37.5rem) { /* 600px */
+    html { font-size: 43.75%; }
+    .menu-btn { display: block; }
+    .nav-links { display: none; } /* Hide nav by default on mobile */
+    /* pseudo-class :checked is used to detect when the hidden checkbox is toggled on. It enables CSS-only mobile menu toggling. */
+    #nav-toggle:checked ~ nav .nav-links { display: flex; flex-direction: column; gap: 2rem; position: absolute; top: 100%; left: 0; background: #ffffff; width: 100%; padding: 2rem; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+    .skills-grid, .project-grid { 
+        /* grid-template-columns: Defines the columns of the grid. Here, 1fr creates a single column layout for very small screens. */
+        grid-template-columns: 1fr; 
+    }
+    .hero h1 { font-size: 4.8rem; }
+    .hero-break { display: none; } /* Hide break [01:10:45] */
+    .contact-details { gap: 2rem; }
+}
+
+/* --- PSEUDO-CLASS DEFINITIONS (end of file) --- */
+/* Pseudo-classes target specific states of an element. They are used like selector:pseudo-class. */
+/* Examples used in this project: */
+/*   :hover    - style when the mouse pointer is over an element (buttons, cards). */
+/*   :checked  - style when a checkbox or radio input is selected (mobile menu toggle). */
+/*   :focus    - style when an element is focused by keyboard/tab navigation (not used here yet). */
+/*   :active   - style when an element is being activated (pointer down on links/buttons). */
+/*   :visited  - style for links the user has already clicked (not used here yet). */
+/*   :first-child / :last-child - select first/last among siblings (not used in this project yet). */
+/*   :nth-child(odd|even|n) - select specific child indexes for repeating design patterns. */
+
+/* Popular use-case: Add hover effect on buttons and cards. */
+/* .btn:hover { background: darkblue; } */
+
+/* Popular use-case: Toggle mobile menu with checkbox state. */
+/* #nav-toggle:checked ~ nav .nav-links { display: flex; } */
+
+
+
+    /* #nav-toggle:checked ~ nav .nav-links { 
+        display: flex; 
+        flex-direction: column; 
+        gap: 2rem; 
+        position: absolute; 
+        top: 100%; 
+        left: 0; 
+        background: #ffffff; 
+        width: 100%; 
+        padding: 2rem; 
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+    } */

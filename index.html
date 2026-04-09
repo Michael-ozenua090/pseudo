@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michael Ozenua | Tech Facilitator & Robotics Engineer</title>
+    
+    <!-- Font Awesome CDN: Loads icon library from a Content Delivery Network (CDN). CDNs are networks of servers that deliver content quickly by hosting files globally. We use CDNs to load external libraries like icons without hosting them ourselves, improving load times. Here, it loads Font Awesome icons (e.g., fa-solid, fa-robot) which are scalable vector icons used for visual elements. To acquire the link: Visit fontawesome.com, go to their CDN documentation, and copy the link tag for the version you need. -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Preconnect to Google Fonts: Tells the browser to establish early connections to Google's servers for faster font loading. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Google Fonts CDN: Loads the 'Inter' font family from Google's CDN. We use CDNs for fonts to avoid hosting font files locally, ensuring fast, reliable delivery. To acquire the link: Visit fonts.google.com, select the font family (e.g., Inter), choose weights/styles, and copy the generated link tag. -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Local stylesheet: Links to our custom CSS file for styling the page. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <!-- Multiple classes: Elements can have multiple CSS classes separated by spaces. Each class applies different styles, allowing for modular and reusable styling. For example, 'container nav-flex' combines layout (container) and flex-specific styles (nav-flex). -->
+        <div class="container nav-flex">
+            <div class="logo">M.<strong>OZENUA</strong></div>
+            <input type="checkbox" id="nav-toggle">
+            <label for="nav-toggle" class="menu-btn" aria-label="Toggle navigation menu">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#portfolio">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+                </ul>
+            </nav>
+        </div> 
+    </header>
+
+    <main>
+        <section class="hero">
+            <!-- Multiple classes: 'container hero-grid' combines general layout (container) with specific grid styling for the hero section (hero-grid). -->
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <h1>Building the future of <br class="hero-break"> STEM and Robotics.</h1>
+                    <p>Expert Facilitator at Speta Business Academy and GCI STEM. Specialized in Python, Data Analytics, and student mentorship.</p>
+                    <div class="cta-group">
+                        <a href="#portfolio" class="btn btn-primary">See My Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-box">
+                        <!-- Font Awesome icon: fa-solid indicates solid style icons, fa-microchip is the microchip icon. Font Awesome is a library of scalable vector icons; 'fa-' classes style them for use in HTML. -->
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="bg-light">
+            <div class="container">
+                <h2 class="section-title">Core Expertise</h2>
+                <!-- Multiple classes: 'grid skills-grid' combines general grid layout (grid) with specific column setup for skills (skills-grid). -->
+                <div class="grid skills-grid">
+                    <div class="skill-card">
+                        <!-- Font Awesome icon: fa-brands indicates brand/style icons, fa-python is the Python logo icon. -->
+                        <i class="fa-brands fa-python"></i>
+                        <h3>Python Dev</h3>
+                        <p>Automation, data structures, and back-end logic for academic tools.</p>
+                    </div>
+                    <div class="skill-card">
+                        <!-- Font Awesome icon: fa-solid indicates solid style icons, fa-robot is the robot icon. -->
+                        <i class="fa-solid fa-robot"></i>
+                        <h3>Robotics</h3>
+                        <p>STEM curriculum design and hardware implementation.</p>
+                    </div>
+                    <div class="skill-card">
+                        <!-- Font Awesome icon: fa-solid indicates solid style icons, fa-chart-pie is the pie chart icon. -->
+                        <i class="fa-solid fa-chart-pie"></i>
+                        <h3>Data Analytics</h3>
+                        <p>Visualizing insights and teaching data-driven decision making.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio">
+            <div class="container">
+                <h2 class="section-title">Project Gallery</h2>
+                <!-- Multiple classes: 'grid project-grid' combines general grid layout (grid) with specific column setup for projects (project-grid). -->
+                <div class="grid project-grid">
+                    <div class="project-card">
+                        <div class="project-image" style="background: #e2e8f0;">
+                            <div class="project-overlay">
+                                <p>Hardware-Software Integration for STEM.</p>
+                                <a href="#" class="btn-sm">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h4>Autonomous Bot</h4>
+                            <span>Robotics</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image" style="background: #cbd5e1;">
+                            <div class="project-overlay">
+                                <p>Automated grading for Python students.</p>
+                                <a href="#" class="btn-sm">Case Study</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h4>Edu-Grader Pro</h4>
+                            <span>Python Automation</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image" style="background: #94a3b8;">
+                            <div class="project-overlay">
+                                <p>Centralized hub for student resources.</p>
+                                <a href="#" class="btn-sm">Explore</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h4>NACOS Hub</h4>
+                            <span>Web Development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="bg-light">
+            <div class="container">
+                <h2 class="section-title">Experience</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="dot"></div>
+                        <h4>Lead Facilitator</h4>
+                        <small>Speta Business Academy | 2025 - Present</small>
+                        <p>Driving technical excellence through Python and Data Analytics courses.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="dot"></div>
+                        <h4>STEM Mentor</h4>
+                        <small>GCI STEM Program | 2024 - 2025</small>
+                        <p>Facilitating robotics workshops and engineering projects for students.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="bg-light">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-info">
+                    <p>Ready to collaborate on STEM projects or robotics education? Let's connect!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <!-- Font Awesome icon: fa-solid fa-envelope is the envelope icon for email. -->
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>michael.ozenua@example.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <!-- Font Awesome icon: fa-solid fa-phone is the phone icon. -->
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+1 (123) 456-7890</span>
+                        </div>
+                        <div class="contact-item">
+                            <!-- Font Awesome icon: fa-solid fa-map-marker-alt is the location pin icon. -->
+                            <i class="fa-solid fa-map-marker-alt"></i>
+                            <span>Lagos, Nigeria</span>
+                        </div>
+                    </div>
+                    <a href="mailto:michael.ozenua@example.com" class="btn btn-primary">Send Email</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Michael Ozenua. Designed with Professional Responsive Standards.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
